@@ -7,6 +7,7 @@
 #include "surface/EnergyTriangleOrthotropicStVK.h"
 #include "surface/EnergyTriangleStretching.h"
 #include "volume/EnergyPrescribedPositionsTetBarycentric.h"
+#include "volume/EnergyTetAnisotropicARAP.h"
 
 namespace stark
 {
@@ -32,6 +33,7 @@ namespace stark
 		std::shared_ptr<EnergyDiscreteShells> discrete_shells;
 		std::shared_ptr<EnergyQuadraticBending> triangle_quadratic_bending;
 		std::shared_ptr<EnergyTetStrain> tet_strain;
+		std::shared_ptr<EnergyTetAnisotropicARAP> tet_anisotropic_arap;
 		std::shared_ptr<EnergyTriangleArea> triangle_area;
 	};
 }

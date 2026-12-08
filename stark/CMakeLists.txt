@@ -103,6 +103,8 @@ set(MODELS_DEFORMABLES_FILES
 
 	src/models/deformables/volume/EnergyTetStrain.cpp
 	src/models/deformables/volume/EnergyTetStrain.h
+	src/models/deformables/volume/EnergyTetAnisotropicARAP.cpp
+	src/models/deformables/volume/EnergyTetAnisotropicARAP.h
 	src/models/deformables/volume/EnergyPrescribedPositionsTetBarycentric.cpp
 	src/models/deformables/volume/EnergyPrescribedPositionsTetBarycentric.h
 

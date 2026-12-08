@@ -19,5 +19,6 @@ Deformables::Deformables(Stark& stark, spPointDynamics dyn)
 	this->discrete_shells = std::make_shared<EnergyDiscreteShells>(stark, dyn);
 	this->triangle_quadratic_bending = std::make_shared<EnergyQuadraticBending>(stark, dyn);
 	this->tet_strain = std::make_shared<EnergyTetStrain>(stark, dyn);
+	this->tet_anisotropic_arap = std::make_shared<EnergyTetAnisotropicARAP>(stark, dyn);
 	this->triangle_area = std::make_shared<EnergyTriangleArea>(stark, dyn);
 }
